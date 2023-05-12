@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "balmy-renderer-380823",
+  "private_key_id": "bdd7e023e5aef472cd985d3f65d5513e91a1a1ff",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC3etgzTypwgTef\ngWO44GHu9pJQUCoBfpWSS7PHlClLH7rgBh3O/GMxFVrG+xg+rV2qWASFm3YeIp/B\nnBcy8h9xqEnePRvVSdi3ACRtsA9xUeF7poq0m2lSVmQZ42DAndP8QVdexU+l8zB4\nxuE0ZR56RGX/RDXEUqOz60cjI3MMveuA0B8ir3SNa7w2TA2+2EjsyshjQr2oU/b3\ngZkJHj7hSSYoeP6wZMrGLMaXECZicsb3V7axDuHvCODYpH3cW+oR2V+aWcWDySkL\nAKQhoZBF7ZW4j9G4zxqIauUQXeteb9MAKXxhOcrchkdtGFwfketH1CuteOIYcoms\nx5wrzOprAgMBAAECggEAU61OKYRKvhloRTHMyXVnpIRGMSOGLL1OuHQW7wfGl1DG\nuMGBWbMoB6wOBN5h7b/CDlxq34YJZe/zfOhTejQLHBocaiLjbS/rCnahpnabbFpj\n47EN5BVWgKsOpvHYX6/7DDm+f2WsD+prakGFVpBhSHCmNbclcD4iE31TKZbSsvWo\n3/xVTJxma0VdwDpueLjW8zdjKscaPGbvdMP2dh6IUaP5BiXpQ9aCCfyGoK+MlgoY\nSNlyVU0RrzLv4FfV5gx6OCOIaUhGkFSAx3ju3+IUCCyUOnVemhrMm0qtnKf29U7Q\nN8n9Czsoo49VKD7byOg/PjAu6ruX7WU6Sd4grtNCRQKBgQD54bGhympDHdJDbJfW\n0Hqs8tAU5W2vqidkDeAD+hMlt89URMXX/jg/3r0dmbJKH1Fxy+y9nL2iqwXKfSQA\nc2oFR4bKOyNuppucAQAkQXESEyzR5iFiyDHKgaQmUtSXKfHuZck3NlkHsiQmg9UA\nd2e7AqRAFHyoVo0wH7+nX2CRlwKBgQC7+O6BT5rbfL+1+O0r1WiLp7MM2+wuNNgX\nslovdCnsw1M+yBuQyUsXYIr00dHfjgXBHevk8MbskRJja40c5PPTv7mulceC+3SJ\nwSl1ntrP4dDD95/xnD1pMK3SPqN4BbGTMcxByElxUtHYsXyStiWsZbA3kBK3ZDEP\nXf8FuCvgTQKBgAhZoGP1raNchcA3CsPk55SL8KQiHo42M2bGh+vaGXWzNLxuJ+ZV\n2m9X9B3fGvQbI8+XruuPJ08eQ+1GTUOul6Zhg4GShFaYPq7x4Z1UioC+H0tMU2VH\np1JLDr8xGWWLw0fiIt0zdboqG8cltKJ1WwQGzJJPnPLLIaCwDul66HE1AoGAZwCZ\ncTJ14SASzVyCWiqvBxf1/W3llcxPPWz2DlrRPnQqAZUVxdkH1N+KRW1UW/QvIwuK\nYAGwf6FfOiuNP/AVzEqbLRfWI+g2i+XVGibaMF/FTh06/+JlpGaQWU0JtpMoI0h+\nbO2bkQWZB+z6HkrBih6O2WORXf0BBTK0tCWfpWECgYEAkX2AT3TlxmWhgEvAiwHZ\ng0XUKwTUNO5fHHaelu9MXtCyhEA7gPUUKCxZNGIDtqx228yOE7WSRUh+GhNFzY4K\np2QTe4XjrsFXI/7d/C2MFfX71nVFR2LFM3iANRy09hj/x5d/WJBlnba4Rk1wsw8X\n6FYm3xubNMwwAkvf9WV5FEE=\n-----END PRIVATE KEY-----\n",
+  "client_email": "strela@balmy-renderer-380823.iam.gserviceaccount.com",
+  "client_id": "117147265967445071725",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/strela%40balmy-renderer-380823.iam.gserviceaccount.com"
+}
