@@ -15,7 +15,7 @@ def query(q):
     try:
         query_job.result()
     except:
-        query_job = "done"
+        query_job = "error"
 
     return query_job
 
@@ -34,21 +34,30 @@ def getUsersIds():
     ids = [d[0] for d in data]
     return ids
 
+def insertUser(data):
+    qr = lambda \
+        data: "INSERT INTO `balmy-renderer-380823.strela.ipsy_users` (user_id,name , hair, eyes, skin,img_src, join_date) VALUES ('{}', '{}', '{}', '{}' , '{}', '{}' , '{}')".format(
+        data["user_id"], data["name"], data["hair"], data["eyes"], data["skin"], data["img_src"], data["join_date"])
+
+    return client.query(qr(data))
+
 
 q = """CREATE TABLE `balmy-renderer-380823.strela.ipsy_users` (
   `id` INT64 NOT NULL GENERATED ALWAYS AS IDENTITY,
-  `user_id` INT64 NOT NULL,
+  `user_id` STRING NOT NULL,
   `name` STRING,
   `hair` STRING,
   `eyes` STRING,
   `skin` STRING,
   `img_src` STRING,
   `join_date` STRING,
-  PRIMARY KEY (`id`)
+  PRIMARY KEY (`id`),
+  UNIQUE (`user_id`)
 );
 """
-# # print(client.query(q))
+# print(client.query(q))
 # d = getProductIds()
-# # query("DROP TABLE `balmy-renderer-380823.strela.ipsy_users`")
+# query("DROP TABLE `balmy-renderer-380823.strela.ipsy_users`")
+# print(client.query(f"select * from {IDS.users} ;" ))
 # for i in d :
 #     print(i)

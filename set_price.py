@@ -21,4 +21,3 @@ def run():
             query(update_query)
             print("and updat this price " )
             print(price)
-run()

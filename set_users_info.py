@@ -1,5 +1,5 @@
 from selenium import webdriver
-from querys import getUsersIds, query
+from querys import getUsersIds, query ,insertUser , getProductIds
 import requests
 chrome_options = webdriver.ChromeOptions()
 chrome_options.add_argument('--headless')
@@ -19,29 +19,43 @@ def request(number):
     response = requests.request("GET", url, data=payload, headers=headers, params=querystring)
 
     return dict(response.json())
-def getUserInfo(name):
+def getFirstData(Id):
+    driver.get(f"https://www.ipsy.com/product/{Id}/")
+    q = "var dict = document.querySelector('.accordion-label')" \
+        ".querySelector('span').nextElementSibling.nextElementSibling" \
+        ".textContent ; return dict"
+    number = int(str(driver.execute_script(q)).replace("(","").replace(")",""))
+    users =  request(number).get("data")
+
+    data = []
+    data.append("this is the first data 'userId' , 'userName' , 'userImage'")
+    for user in users:
+        row = {}
+        row["user_id"] = user["userId"]
+        print("user id     >>>>>>    " + str(user["userId"]))
+        row["name"] = user["userName"]
+        print("userName     >>>>>>    " + str(user["userName"]))
+        row["img_src"] = user["userImage"]
+        print("userImage     >>>>>>    " + str(user["userImage"]))
+        data.append(row)
+
+    return data
+
+def getSecondDats(name):
     driver.get(f'https://www.ipsy.com/profile/{name}')
     data = driver.execute_script(js_code)
     return dict(data)
-
-
-def getUserName(Id):
-    driver.get(f"https://www.ipsy.com/product/{Id}/")
-    q = "var dict = document.querySelector('.accordion-label').querySelector('span').nextElementSibling.nextElementSibling.textContent ; return dict"
-
-    number = int(str(driver.execute_script(q)).replace("(","").replace(")",""))
-    return request(number)
-
 def run():
-    # q =lambda data : "INSERT INTO `balmy-renderer-380823.strela.ipsy_users` (hair, eyes, skin, join_date) VALUES ('"+data["hair"]+"', '"+data["eyes"]+"','"+data["skin"]+"', '"+data["join_date"]+"')"
-    q = lambda data ,name: "INSERT INTO `balmy-renderer-380823.strela.ipsy_users` (name , hair, eyes, skin, join_date) VALUES ('{}', '{}', '{}', '{}' , '{}')".format(name , data["hair"], data["eyes"], data["skin"], data["join_date"])
-    names = getUsersIds()
+    products = getProductIds()
     x = 0
-    for name in names:
-        data = getUserInfo(name)
+    for Id in products:
+        firstdata = getFirstData(Id)
+        name = str(firstdata["userName"]).split(" ")[0]
+        getSecondDats(name)
 
-        query(q(data, name))
-        print(name)
+
+
+        print(Id)
         print(x)
         x = + 1
 

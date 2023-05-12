@@ -1,3 +1,4 @@
-import set_users_info
-print(set_users_info.getUserInfo())
-set_users_info.driver.quit()
+a = {1:33,2:44}
+b ={3:44,5:6}
+a.update(b)
+print(a)
